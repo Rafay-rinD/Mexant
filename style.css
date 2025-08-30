@@ -1,0 +1,245 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#main{
+background: url(images/slide-01.jpg) center center;
+width: 100%;
+/* height: 100vh; */
+background-position: center;
+background-size: cover;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 18px;
+}
+
+.logo img{
+    width: 180px;
+    
+}
+.nav-links ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links ul li{
+    list-style-type: none;
+}
+
+.nav-links ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links .btn{
+    padding: 14px;
+    width: 150px;
+    color: white;
+    background-color: rgb(240, 183, 26);
+    border-radius: 8px;
+    border: none;
+}
+
+#main .main-text{
+    padding: 85px;
+}
+#main .main-text h2{
+    font-size: 48px;
+    color: white;
+}
+
+#main .main-text p{
+    font-size: 24px;
+    color: white;
+}
+
+#main .btns button:nth-child(1){
+    padding: 15px;
+    border-radius: 6px;
+    width: 150px;
+    margin: 12px;
+    border: none;
+    background: green;
+    color: white;
+}
+
+#main .btns button:nth-child(2){
+    padding: 15px;
+    border-radius: 6px;
+    width: 110px;
+    border: none;
+    background: orangered;
+    color: white;
+}
+
+
+#services{
+    margin-top: 50px;
+}
+
+#services .items{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.service{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 40%;
+    margin: 15px 20px;
+    padding: 45px;
+    border-radius: 3px;
+    box-shadow: 0px 0px 10px 0px lightgray;
+}
+
+.service .icon i{
+    font-size: 55px;
+    color: green;
+}
+
+.service .text h3{
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.service .text p{
+    font-size: 14px;
+    color: gray;
+}
+
+#half-image{
+    background: url(images/cta-bg.jpg) fixed center center;
+    padding: 8px;
+}
+#half-image .container{
+    width: 100%;
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+
+#half-image .container .txt h1{
+    font-size: 33px;
+    color: white;
+}
+
+#half-image .container .txt h1 span:nth-child(1){
+    color:green;
+}
+#half-image .container .txt h1 span:nth-child(3){
+    color:orangered;
+}
+
+#half-image .container .btns button:nth-child(1){
+    padding: 15px;
+    border-radius: 6px;
+    width: 150px;
+    margin: 12px;
+    border: none;
+    background: green;
+    color: white;
+}
+
+#half-image .container .btns button:nth-child(2){
+    padding: 15px;
+    border-radius: 6px;
+    width: 110px;
+    border: none;
+    background: orangered;
+    color: white;
+}
+
+#freedom{
+    margin-top: 150px;
+    background: url(images/calculator-bg.jpg);
+}
+
+#freedom .container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+}
+
+#freedom .container .freedom-image img{
+    width: 100%;
+    height: 500px;
+}
+
+#freedom .container .form h5{
+    color: orangered;
+    font-size: 17px;
+}
+
+#freedom .container .form h1{
+    color: white;
+    font-size: 35px;
+}
+
+#freedom .container .form form{
+    width: 100%;
+    margin-top: 80px;
+    font-size: 17px;
+    color: white;
+    padding-bottom: 40px;
+}
+
+
+#freedom .container .form form button{
+    margin-top: 40px;
+    padding: 8px;
+    background-color: orangered;
+    color: white;
+    float: right;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 150px;
+}
+
+#freedom .container .form form input:focus{
+    color:white;
+}
+#freedom .container .form form input{
+    border-radius: 6px;
+    padding: 12px;
+    background-color: rgba(121, 134, 151, 0.7);
+    outline: none;
+    border: none;
+}
+
+footer{
+    background-color: #181d30;
+    padding: 50px 30px;
+    text-align: center;
+    color: white;
+    line-height: 5vh;
+}
+footer h4{
+    font-size: 18px;
+}
+
+footer h5{
+    font-size: 14px;
+}
+footer span{
+    color: orangered;
+}
